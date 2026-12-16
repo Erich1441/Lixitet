@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lixidep.pages.dev/sitemap.xml
